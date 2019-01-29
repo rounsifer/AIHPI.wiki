@@ -5,7 +5,7 @@
 **Deliverables**
 
 * [Prospectus](https://github.com/iJEEBUS/AIHPI/wiki/Prospectus)
-* [Feasibility Study] ()
+* [Feasibility Study] (https://github.com/iJEEBUS/AIHPI/wiki/Feasibility-Study)
 
 **Journals**
 
