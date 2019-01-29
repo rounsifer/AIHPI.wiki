@@ -10,7 +10,7 @@ The frontend development will make heavy use of the framework React and the lang
 ## Data Integrity
 Because this software is going to be comparing the users inputted information to information that it knows is correct, that data must be stored somewhere. In order to handle this, we will be using MySQL. Due to our prior experience with it, MySQL seems to be the best fit. Not to mention, the data that we will be storing can make use of schemaless database, which is exactly what MySQL is. Since we plan to incorporate the ability for users to login and an earn trophies for the scores that they achieve on their reports, our database currently takes this form:
 
-﻿
+﻿![ER-Diagram](https://github.com/iJEEBUS/AIHPI/blob/master/report-imgs/ERDiagram.png)
 
 Trophies(TrophyTitle, Description, Topic)
 
