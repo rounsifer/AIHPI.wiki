@@ -7,3 +7,6 @@ Total: .2h
 1h meat sponcer and talked about program
 Total: 1h
 
+01-17-2019
+.5h talked about what we are going to do
+Total: .5h
