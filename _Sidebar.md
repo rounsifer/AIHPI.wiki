@@ -7,6 +7,7 @@
 * [Prospectus](https://github.com/iJEEBUS/AIHPI/wiki/Prospectus)
 * [Feasibility Study](https://github.com/iJEEBUS/AIHPI/wiki/Feasibility-Study)
 * [Feasibility Study Presentation](https://docs.google.com/presentation/d/17WXZxCZZE5nUwGm-kGnQT7b0mL4RS3wu1OkmY9a08so/edit?usp=sharing)
+* [Sprint 1 Report](https://github.com/iJEEBUS/AIHPI/wiki/Sprint-1-Report)
 
 **Journals**
 
