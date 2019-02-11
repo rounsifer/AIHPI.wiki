@@ -1,7 +1,7 @@
 # Team AIHPI
 _Ron Rounsifer, Dan Schroeder, Eric Schoenborn_
 
-##Overview
+## Overview
 When a patient visits a health provider, whether it be from a hospital, urgent care, or a family doctor, the chief concern (CC) is the first statement made to provider, which should describe the health issues/concerns that caused the patient to seek medical attention. From this CC, the working doctor is able to generate a short list of potential reasons behind the illness, which is known as the differential diagnosis (DDx). Out of these reasons, one of them will be the most likely reason for the illness at hand, which is called the favored diagnostic hypothesis (FDH). One heavily used method of FDH generation is by applying a “All-Inclusive History of Present Illness” process. This process is more of problem-solving tool that physicians are able to use to efficiently make the most likely diagnosis of a patient's CC. Once a FDH has been established the doctor can then begin to run calculated tests on the patient while initiating the proper treatment. Of course, it is important that this FDH be correct in order for the patient to begin their recovery process as efficiently as possible. The focus of this capstone project is to provide software that will bundle with the book that Dr. John Sheagren and Dr. Adam Killian are writing for students of medicine about how to quickly, and accurately, generate an AIHPI that will help the patients to receive the best care possible.
 In this report we describe our intended goals for Sprint 1, our progress report, Problems that arose and our goals looking forward.
  
