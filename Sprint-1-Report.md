@@ -27,6 +27,7 @@ This Objective went relatively smoothly.  With meeting with Dr. Sheagren and att
 
 #### Research Django and Heroku
 Both Ron and Daniel being the primary focus of the backend worked on better understanding how to actually use Django and Heroku.  With Ron taking the lead he developed the baseline for our application to come and Daniel kept up with the code being developed and understands what's currently written and where we're going next.  We have also found a playlist on youtube that helped us get our baseline and will be helping us as we move forward.
+
 https://www.youtube.com/playlist?list=PLillGF-RfqbbRA-CIUxlxkUpbq0IFkX60  
 
 #### Initialize / get familiar with the code base
