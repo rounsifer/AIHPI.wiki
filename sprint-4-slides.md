@@ -1,0 +1,1 @@
+https://docs.google.com/presentation/d/e/2PACX-1vTwoaVMwk7-4RK8qoNK4i3R6X-ItmWIshI9rTq6xa_RyIAB3_rSgandjjc0JTJ8mjnijonTsXYXm3UG/pub?start=false&loop=false&delayms=3000
