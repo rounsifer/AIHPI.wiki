@@ -9,6 +9,7 @@ Worked on Prospectus .5h
 
 ### 1/18/19 
 Completed the GitHub Assignment .5h
+
 This certifies that I have completed the assigned git reading / exercises.
 
 ### 1/23/19 
@@ -16,6 +17,7 @@ Met With Sponsor and sat in on a workshop he gave on the AIPHI process 2.5h
 
 ### 1/28/19 
 Worked on Feasibility Study 1h
+
 Looked into resources to use for our application (Django and Heroku selected as a group) 1.5h
 
 ## Start of Sprint 1
@@ -30,18 +32,22 @@ Continued Self Teaching of Django 1h
 
 ### 2/9/19
 Watched videos from the Playlist Ron found for development 2h
+
 Ran Through and understood Rons Code .5h
 
 ### 2/10/19
 Continued watching the playlist 1h
+
 Worked on Sprint 1 Report, Closed out ZenHub (Figured out ZenHub) 2h
 
 ## Sprint 2
 Sprint 2 started working on DB with original back end model.
+
 When the new back end was implemented I trashed the DB i was working on as it had to be set up differently. 5h
 
 ## Sprint 3 
 Worked on acquainting my self with the new back-end, and new DB set up. ~2 hours, 3 different days 
+
 Had multiple finals and projects due during the first week and spring break the second week and ended up getting behind on this project. 
 Sorry for the lack of logging in Sprint 2 and 3 and do not remember exact dates and tried to properly log overall to the best of my ability looking back.
 
@@ -53,23 +59,22 @@ Started to work on initializing the DB 1.5h
 Continued on DB, got some new single entity tables up 2h
 
 ### 3/24/19 
-Finished creation of all tables
-removed the little bit of mock data we had and wiped the DB since i change multiple attributes and was having many issues with migrations.
+Finished creation of all tables. removed the little bit of mock data we had and wiped the DB since i change multiple attributes and was having many issues with migrations.
 created 1 to Many tables for foreign keys 9h
 
 ## Sprint 5
 ### 3/28/19 
 Started working on adding on_delete Statements to foreign keys 1.5h
+
 Added problem_topics table so each problem can be assigned more than one topic .5h
 
 ### 3/30/19
 worked on adding Unique Together methods to allow multiple columns to be unique 2h
+
 Finished working on on_delete Statements .5h
 
 ### 4/1/19
-Finished up working on the DB topics from 3/28 & 3/30
-The DB model worked on from Sprint 4 was overwritten so briefly retrieved the files from commit 80d8d94 and reimplemented the DB
-Re-added mock data to the DB 3h
+Finished up working on the DB topics from 3/28 & 3/30. The DB model worked on from Sprint 4 was overwritten so briefly retrieved the files from commit 80d8d94 and reimplemented the DB. Re-added mock data to the DB 3h
 
 ## Total to Date: 48.25h
 #### Prior to Sprint 1: 7.25h
