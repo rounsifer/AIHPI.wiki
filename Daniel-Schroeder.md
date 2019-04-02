@@ -36,16 +36,16 @@ Ran Through and understood Rons Code .5h
 Continued watching the playlist 1h
 Worked on Sprint 1 Report, Closed out ZenHub (Figured out ZenHub) 2h
 
-### Sprint 2
+## Sprint 2
 Sprint 2 started working on DB with original back end model.
 When the new back end was implemented I trashed the DB i was working on as it had to be set up differently. 5h
 
-### Sprint 3 
+## Sprint 3 
 Worked on acquainting my self with the new back-end, and new DB set up. ~2 hours, 3 different days 
 Had multiple finals and projects due during the first week and spring break the second week and ended up getting behind on this project. 
 Sorry for the lack of logging in Sprint 2 and 3 and do not remember exact dates and tried to properly log overall to the best of my ability looking back.
 
-### Sprint 4
+## Sprint 4
 ### 3/21/19
 Started to work on initializing the DB 1.5h
 
@@ -57,7 +57,7 @@ Finished creation of all tables
 removed the little bit of mock data we had and wiped the DB since i change multiple attributes and was having many issues with migrations.
 created 1 to Many tables for foreign keys 9h
 
-### Sprint 5
+## Sprint 5
 ### 3/28/19 
 Started working on adding on_delete Statements to foreign keys 1.5h
 Added problem_topics table so each problem can be assigned more than one topic .5h
