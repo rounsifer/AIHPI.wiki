@@ -76,10 +76,20 @@ Finished working on on_delete Statements .5h
 ### 4/1/19
 Finished up working on the DB topics from 3/28 & 3/30. The DB model worked on from Sprint 4 was overwritten so briefly retrieved the files from commit 80d8d94 and reimplemented the DB. Re-added mock data to the DB 3h
 
-## Total to Date: 48.25h
+### 4/5/19
+Looked into Issue with on_delete=set_null admin tool issue 1.5 hr
+
+### 4/6/19 
+Looked into rons code for user authentication and small changes local changes to DB. 2hr
+Looked into reading pdf files / processing data prior to knowing about the format change to docx 1hr
+
+### 4/7/19
+Sprint 5 report written posted to wiki and small updated to poster 1hr
+
+## Total to Date: 53.75h
 #### Prior to Sprint 1: 7.25h
 #### Sprint 1: 10h
 #### Sprint 2: 5h
 #### Sprint 3: 6h
 #### Sprint 4: 12.5h
-#### Sprint 5: 7.5h
+#### Sprint 5: 13h
