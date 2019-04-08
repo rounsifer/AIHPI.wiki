@@ -56,4 +56,6 @@ Total 5h
 04-07-2019:
 2h user input fully functional
 .5h star score finish
-Total 2.5 hours
+3h rearranging and filling out poster. making graphics for poster.
+.25h filling out front end portion of sprint doc 
+Total 5.75 hours
