@@ -84,12 +84,12 @@ Looked into rons code for user authentication and small changes local changes to
 Looked into reading pdf files / processing data prior to knowing about the format change to docx 1hr
 
 ### 4/7/19
-Sprint 5 report written posted to wiki and small updated to poster 1hr
+Sprint 5 report written posted to wiki and small updated to poster 3hr
 
-## Total to Date: 53.75h
+## Total to Date: 55.75h
 #### Prior to Sprint 1: 7.25h
 #### Sprint 1: 10h
 #### Sprint 2: 5h
 #### Sprint 3: 6h
 #### Sprint 4: 12.5h
-#### Sprint 5: 13h
+#### Sprint 5: 15h
