@@ -31,3 +31,29 @@ Total:3h
 2h finished up front end mostly buttons
 Total: 2h
 
+03-26-2019
+3h front end makeover.
+Total: 3h
+
+04-01-2019
+1h came up with data structure for game to have detailed health form.
+2h created health form template for the data section of the game.
+Total: 3h
+
+04-02-2019
+3h made questions type component that allows for 4 different types of questions (fill in the blank, true/false, multiple choice, and short answer)
+Total 3h
+
+04-03-2019
+4h made the health form template dynamic. Only does it fill spaces in with game data, but will remove completely unused rows, and cells that the above cell already display "none" will remain a blank space. this cuts down on redundancy and space.
+Total 4h
+
+04-06-2019
+2h number scoring now is proportional to correct answers and number of question
+3h each half star icon is equal to 10% and stars will appear to represent the user score (not working)
+Total 5h
+
+04-07-2019:
+2h user input fully functional
+.5h star score finish
+Total 2.5 hours
