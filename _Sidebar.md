@@ -10,6 +10,7 @@
 * [Sprint 1 Report](https://github.com/iJEEBUS/AIHPI/wiki/Sprint-1-Report)
 * [Sprint 2 Slides](https://github.com/iJEEBUS/AIHPI/wiki/Sprint-2-Slides)
 * [Sprint 5 Report](https://github.com/iJEEBUS/AIHPI/wiki/Sprint-5-Report)
+* [Poster](https://github.com/iJEEBUS/AIHPI/blob/master/All_Inclusive_Health_and_Present_Illness_Report.pdf)
 
 **Journals**
 
