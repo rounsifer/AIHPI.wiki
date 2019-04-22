@@ -20,7 +20,7 @@ Total: 2h
 Total: 2h
 
 02-07-2019
-2h set up react project and made login page
+2h setup react project and made login page
 Total: 2h
 
 02-09-2019
@@ -59,3 +59,20 @@ Total 5h
 3h rearranging and filling out poster. making graphics for poster.
 .25h filling out front end portion of sprint doc 
 Total 5.75 hours
+
+04-16-2019:
+4h created end of game animations
+Total 4h
+
+04-18-2019:
+1h prepared for presentation.
+Total 1h
+
+04-19-2019:
+2.5h set up and presented project.
+Total 2.5h
+
+04-22-2019:
+1.5h meat with sponsor and demoed project. Talked about the future of the game.
+.5h travel time.
+Total 2h
