@@ -86,10 +86,31 @@ Looked into reading pdf files / processing data prior to knowing about the forma
 ### 4/7/19
 Sprint 5 report written posted to wiki and small updated to poster 3hr
 
-## Total to Date: 55.75h
+## Sprint 6
+### 4/16/19
+Cleaned up reviewed some data, test case, and talking points / prepared for project day 1hr
+
+### 4/18/19
+Project Day 2hr
+
+### 4/19/19
+minor db changes set-up locally possibly slight structure change to implement 1hr
+
+### 4/20/19
+Continued to work on db back-end did not end up using due to more slight changes needed after talking to the doctor on 
+4/22/19 1.5hrs
+
+### 4/22/19 
+meet with our sponsor including travel time 2hr
+
+### 4/23/19
+Worked on final report 2.5hr
+
+## Total to Date: 65.75h
 #### Prior to Sprint 1: 7.25h
 #### Sprint 1: 10h
 #### Sprint 2: 5h
 #### Sprint 3: 6h
 #### Sprint 4: 12.5h
 #### Sprint 5: 15h
+#### Sprint 6: 10hr 
