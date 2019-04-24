@@ -1,0 +1,91 @@
+# Final Report 
+### Ron Rounsifer, Daniel Schroeder, and Eric Schoenborn
+
+
+## Abstract
+When a patient visits a health provider the chief concern (CC) is the first statement made to the provider from which the working doctor is able to generate a short list of potential reasons behind the illness. To determine the most likely diagnosis, a method known as the “All-Inclusive History of Present Illness” process. Of course, it is important that this favored diagnosis is correct in order for the patient to begin their recovery process as efficiently as possible. The focus of this capstone project is to provide a piece of software that will bundle with a textbook that Dr. John Sheagren and Dr. Adam Killian are writing for students of medicine about how to quickly, and accurately, generate an AIHPI that will help the patients to receive the best care possible.
+
+## Introduction
+When a patient first visits a health provider, their first interaction is with a nurse or doctor to collect information about the patient.  After all of the data is collected including the chief concern, past medical history, current medications, habits and more.  The doctor has to analyze the patient case and come up with a solution using the AIHPI report.  This report has to be short and concise and able to be verbalised to other doctors or medical staff to say what the course of action will be for the patient and for what reasoning.  By honing one’s skills on this process, there will be a lot of time saved in between doctor changes, as this report will get the next doctor up to date and help doctors to identify the proper issue that the patient is having so they can get straight to treatment rather than get stuck at the diagnosis phase.
+
+To help train medical students, Dr. John Sheagren and Dr. Adam Killian are writing a book on this topic and our application is meant to supplement the learning from the book.  Our application will act as a learning tool by simulating the whole process for practicing medical students.  When the application is started the user will be able to select their year, this being the fact that third year medical students know more than second year medical students and so on.  They’ll select their difficulty which determines how much time each question is allocated for a proper answer and finally they will be able to select how many problems they would like to take on.  From their they will have as much time to review the patient’s information that they would collect during their initial meeting with the patient, and when there ready proceed to answer some questions about the data.  These questions are meant to help the student verify that they have pulled out important information as well as make sure that they have familiarized themselves with the dataset.  After answering a few questions the last portion will ask the user to finally type a full AIHPI report for the current patient,  which will then be compared to a predefined solution and checked for similarities.  At the end the user will be granted a score based off of correctness of the original questions and similarity ratings from their report to the given solution.  
+
+
+## Parts of our Project
+
+### Frontend 
+The front end of the AIHPI was created in React. The reason this choice was made is because of reacts ability to compartmentalize and the doctors uncertainty in what a final product should do and want his desire to add on in the future. React uses a the concept of components which allows easy maintenance on individual part and makes it extremely simple to add new parts. Along with react; HTML, CSS, and Javascript (which react is an extension of) were used to achieve full fidelity. The frontend of the product is dynamically influenced by data queried from the database. Because of this it will be very to add new questions.
+
+### Backend
+Application Programming Interface (API)
+In order to create the RESTful API (application programming interface) that will allow the frontend to send queries to the server, we decided to make use the web development framework known as Django. Django is a professionally maintained framework that allows for, but does not limit us to: quick and simple API creation, user authentication, and built-in database support for multiple different schemas. Due to the amount of testing and usage of Django out in “real world” software, it felt like a lot better of fit instead of a more lightweight framework (such as Flask) that requires more labor on behalf of the developer with tasks such as having to implement your own user authentication algorithms.
+
+### Hosting
+Developing a web application and running it on a local host is one thing, but in order to make this web application available to those whom have bought the textbook we must host the web application on a server that can be accessed by anyone with an internet connection. The quickest way to get our web-based application to the public is by making use of the cloud hosting service of Heroku. 
+
+### Database implementation
+As mentioned in the backend section above, Django offers built-in support for multiple database management systems (DBMS). Since this was our first attempt at implementing a website using Django we decided to stick with the DBMS that we have previously worked with: MySQL.  This database has entities including keys, users, topics, problems and more.  For our many to many relationships we created an extra table to minimize data duplication.  For these tables we used two foreign keys, unioned them together and created a primary key out the two fields.  By doing this we eliminated from having to have save a lot of duplicate data and successfully link the two tables together to create the relationship.  
+
+
+## Areas of Technical Growth
+
+### Eric Schoenborn
+I believe the largest portion of my growth came from the mindset of writing code of someone else. The doctor told us from the beginning that this was just the first step and that there would be more in the future. Up to this point I was use to writing code for a grade. To be discarded after completion. The program, however, is going to live long after the turn in date. Because of this I had to be much more organized in my code. I gave a tremendous amount more attention to indentation and whitespace that I would do for a normal college program. I also have a bad habit of trying to give all my functions and variables four or less letter names. This is very convenient for me, but a nightmare for anyone else attempting to make since of my code in the future. That is why I to care to give meaningful names to my functions and variables. The final growth in programming came from the idea of immutable variables. Basically, make everything possible a constant. Thought this does cause extra steps in some places, it makes the code vary easy to debug and understand. Lastly, working with any new group is always going to be an experience of growth.
+
+### Daniel Schroeder
+Going into this semester I have not done any major projects with this amount of overhead or detail involved.  In the past all of my projects have been laid out pretty thoroughly, where as going into this project there wasn’t a hard set goal.  This project helped me be able to find something and work on it, unfortunately I was at 20 credits this semester and if I had to do this year over again I would of taken it in the fall when i had more time.  As for actual technical work,  I learned alot about actually making backends, and using Django and Heroku.  This was also my first time building an applied database, which was a really good experience.  Both of these experiences have helped me efficiently look up and learn how to use frameworks, API’s and reading the documentation.  I wish I was more involved in the front end development in this project, but I did get some exposure to it which was interesting to me.  Lastly, my technical write up skills have improved immensely, i’ve never had to present my status in a project to a group of people, so my ability to present has improved immensely.  I also learned how to use github issues to better manage projects via github.  Overall i feel that writing the reports helped in my technical communication skills and reflecting on my own progress.
+
+
+### Ron Rounsifer
+Prior to the semester project, I have had very little to no exposure to web-based development. By this I mean that my web-based technical ability experiences have been limited to brief episodes of work completed with Bootstrap, HTML, and CSS in order to mockup a website fairly quickly, which I did not find to be too pleasurable. Knowing that I do not enjoy frontend development too much I decided to focus on the backend for this project,  but I have had no exposure to the actual inner working of how users are able to connect to/make use of a web application from external networks. Fortunately for me, the backend technology stack that we decided to make use of for the API as well as the hosting of the application (Django, Heroku) are both well-known and well-documented development frameworks that I was able to educate myself in by way of reading the documentation as well as a lot of trial-and-error. I do believe that having to learn new technologies in this manner is in my best interest as it allows me to develop a feel for how the technologies are able to be manipulated and leveraged in order to complete a task quickly and efficiently.
+
+As for my soft skills, the need for bi-weekly reports and presentations only helped to craft my public speaking as well technical writing abilities. Unfortunately, there were not that many opportunities to practice these, but I do feel that the amount of reports completed did was beneficial for me in the long run.
+
+## Software Engineering Code of Ethics and Professional Practice
+
+### Principle 1: Public
+#### 1.01.) Accept full responsibility for their own work.
+Since each member of our team decided to focus solely on one part of the development process  (Eric Schoenborn - frontend / Ron Rounsifer - backend / Daniel Schroder - data management) there is no excuse for any of us to not take full responsibility for the work that we put into our respective areas.
+ 
+### Principle 2: Client and Employer
+#### 2.03.) Use the property of a client or employer only in ways properly authorized, and with the client’s or employer’s knowledge and consent.
+The only property that has been provided to us by our sponsor has been redacted patient physicals along with said patients final All-Inclusive Health and Present Illness report. All of this information sent to us has been kept confidential and is only used to help create our application as intended by our sponsor.
+
+#### 2.05.) Keep private any confidential information gained in their professional work, where such confidentiality is consistent with the public interest and consistent with the law.
+All of the patient cases that our sponsor, Dr. Sheagren, have provided us have been kept confidential by the way of redaction (i.e. removing any unneeded identifying information from the report).  Due to this application relying heavily on previous Doctor-Patient consultations and strict penalties for HIPAA violations, actually gathering a good amount of data has been proving to be difficult. Fortunately, we are able to make use of “alternative data” that can be used for the case of testing/prototyping the web application.
+ 
+### Principle 3: Product
+#### 3.02.) Ensure proper and achievable goals and objectives for any project on which they work or propose.
+We completed goals set by ourselves and reported on these upon the conclusion of each sprint.  Unfortunately, we did have a couple of uneffective sprints (mainly due to lack of communication/strategizing) and had multiple group issues using zenHub burndown charts to properly report the progress on our lab.
+#### 3.13.) Be careful to use only accurate data derived by ethical and lawful means, and use it only in ways properly authorized.
+One of the most difficult parts of this project has been the collection of real-world data that we can use to help train the students of medicine using our application. Our sponsor, Dr. Sheagren, has a multitude of cases that he has examined over the years, but not all of them have been redacted of sensitive patient information. This means that we are unable to use a large chunk of the data that he has been harboring over his career. Still, we have been able to get access to ~25 test cases that, as of current, have been deemed as safe to share with us for the sake of this application.
+ 
+### Principle 5: Management
+#### 5.01.) Ensure good management for any project on which they work, including effective procedures for promotion of quality and reduction of risk.
+Seeing as this was many of ours first experience with web-based development, the beginning of the project featured many different trial-and-error runs in order to see how all of the technologies we decided to use actually interact. Once we had become more accustomed to tech stack, we were able to focus more on the architecture of our software to create a codebase that is easily readable and maintainable. Of course, the design patterns used might not be perfect, but the current codebase has come a long way from our first iteration.
+ 
+### Principle 7: Colleagues
+#### 7.03.) Credit fully the work of others and refrain from taking undue credit.
+I do not believe that anyone in the group has been claiming credit for work they have not done themselves. This, mainly, is not really a problem that we had to look out for since the work has been divided into 3 different sections, one for each of us: frontend, backend, and the database.
+  
+### Principle 8: Self
+#### 8.01.) Further their knowledge of developments in the analysis, specification, design, development, maintenance and testing of software and related documents, together with the management of the development process.
+Having never worked on a web-based application before, this experience has been educational to the point of actually discovering what all is needed to build a successful application.
+
+## Teamwork Reflections
+Throughout the semester, there has been a great deal of miscommunication about what needs to get done when/how we plan on implementing our ideas. This came into play when figuring out what to do for future sprints, to how we actually went about completing our current sprint.  We also had issues working with zenhub and this had to do a lot with lack of communication on what each of us wanted to complete and how long some of the work would take.  Near the end of the semester we defiantly got better with our communication throughout the group and made quite a bit more progress due to this improvement.  If we were to do it all over this would be much higher of a priority.
+
+## Conclusion
+Over the course of this semester, our team has been able to build a web-based application that will be accessed by students of medicine that wish to learn how to go about creating a concise All-Inclusive Health and Present Illness report. As most educational pieces of software, we have designed it to be more of a game than a training session by limiting the time to answer questions as well as assigning points based off of the users answers. To actually give students the ability to use our application we were able to make use of the Django web framework, which allows the user to interact with the server by sending GET/POST requests, and the Heroku cloud platform to serve the application to students on the internet.
+
+### Major Challenges Encountered
+Upon initially meeting with our sponsor, one of the large problems we immediately faced was that of attempting to figure out what our sponsor actually wanted built. Seeing as we both come from completely different backgrounds, there were a few different goals our sponsor wished to accomplish as it was originally unknown what we would be capable of creating. After we were able to sift through examples of AIHPI reports and how medical students are taught how to use them effectively, we were able to generate the idea of a game that is used in tandem by students of medicine.
+
+After we had decided what plan to follow, the largest problem that keeps recurring is Patient-Doctor privilege that protected under HIPAA. Due to legalities, we are not able to make use of just any patient data, which has led us to using fake information for the sake of testing the gameplay. Fortunately, we have been able to get access to ~25 real cases that can be used to populate the game, but it does not look as if there will be many more cases that are made available to us.
+
+### Future work
+Seeing as this game is to be used in tandem with a textbook that is being written by our sponsors, this game should be as mobile as possible so that students are able to study anywhere, not just at a computer lab. Not only that, but the support of built-in microphones on students mobile devices would allow for the student to actually speak their report to the application instead of needing to type it out. Unfortunately, we decided that a mobile application would be useful too late in the development process, causing us to keep the idea on the back burner for another developer who might have the necessary knowledge to go about crafting a mobile companion for this application.
+
+### Keys to Success
+Throughout our time as GVSU, we feel as if the curriculum was sufficient to the point of granting us to the knowledge of how to go about learning, designing, and implementing a web-based application even though many of us have any no experience in it whatsoever. Not only has our schooling been valuable, but the communication aspect of our group might have been our biggest success and our biggest failure. When our communication was open and fluid, the amount of work completed was significantly better than when our communication was lackluster. Fortunately, even though our communication suffered at points, we were able to make up for with the times of good communication as well as the skills we have obtained that involve solving complex problems in an uncomfortable technology environment.
+
